@@ -3,12 +3,12 @@
 **An unofficial English guide to the Behringer CRAVE semi-modular synthesiser**
 
 [![Licence: CC BY-NC-SA 4.0](https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-![Version](https://img.shields.io/badge/version-1.2-blue.svg)
+![Version](https://img.shields.io/badge/version-1.3-blue.svg)
 ![Language](https://img.shields.io/badge/language-English%20(UK)-green.svg)
 
 The Quick Start Guide supplied with the CRAVE covers only the essentials. These notes fill the gap: a guide that explains **what each control does, why it sounds the way it does and how to use it**, with diagrams, graphs, hands-on experiments and 33 presets ready to play.
 
-📄 **[Download the PDF](notes-crave-12-2026_rev-1.2.pdf)** (A4, 89 pages, suitable for double-sided printing, with bookmarks and a clickable table of contents)
+📄 **[Download the PDF](notes-crave-12-2026_rev-1.3.pdf)** (A4, 90 pages, suitable for double-sided printing, with bookmarks and a clickable table of contents)
 
 ---
 
@@ -27,7 +27,7 @@ The Quick Start Guide supplied with the CRAVE covers only the essentials. These 
 | **Patterns** | saving, recalling, changing on the fly, pattern reset, STEP mode |
 | **Arpeggiator** | normal and Hold modes, the 8 playing orders illustrated, external clock |
 | **Patchbay** | every input and every output explained with a hands-on experiment |
-| **Appendix** | default routing, sequencer and settings cheatsheets, **patch sheet to print** |
+| **Appendix** | default routing, **transposition table**, sequencer and settings cheatsheets, **patch sheet to print** |
 | **Presets** | 33 sounds in 7 categories (bass, pluck, lead, drone, keys and pads, FX, percussion): for each one, how it works, a panel diagram with the knobs and switches already set, the cables to connect and space for notes |
 | **Glossary** | the technical terms used in the notes (CV, VCO, VCF, VCA, HP, Eurorack, gate, trigger…) explained in alphabetical order |
 
@@ -67,6 +67,7 @@ This is the English edition of *Appunti Behringer CRAVE*, originally written in 
 
 ## Versions
 
+- **1.3** – December 2026 – added a **transposition table** to the appendix: for each key pressed, the interval and the 13 resulting notes.
 - **1.2** – December 2026 – new fonts and text styles; greyscale figures, suitable for black-and-white printing.
 - **1.1** – December 2026 – first English edition, translated from the Italian version 1.1.
 
