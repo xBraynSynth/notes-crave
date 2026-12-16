@@ -3,12 +3,12 @@
 **An unofficial English guide to the Behringer CRAVE semi-modular synthesiser**
 
 [![Licence: CC BY-NC-SA 4.0](https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-![Version](https://img.shields.io/badge/version-1.3-blue.svg)
+![Version](https://img.shields.io/badge/version-1.3.2-blue.svg)
 ![Language](https://img.shields.io/badge/language-English%20(UK)-green.svg)
 
 The Quick Start Guide supplied with the CRAVE covers only the essentials. These notes fill the gap: a guide that explains **what each control does, why it sounds the way it does and how to use it**, with diagrams, graphs, hands-on experiments and 33 presets ready to play.
 
-📄 **[Download the PDF](notes-crave-12-2026_rev-1.3.pdf)** (A4, 90 pages, suitable for double-sided printing, with bookmarks and a clickable table of contents)
+📄 **[Download the PDF](notes-crave-12-2026_rev-1.3.2.pdf)** (A4, 90 pages, suitable for double-sided printing, with bookmarks and a clickable table of contents)
 
 ---
 
@@ -67,6 +67,7 @@ This is the English edition of *Appunti Behringer CRAVE*, originally written in 
 
 ## Versions
 
+- **1.3.2** – December 2026 – corrected the caption of the second PWM graph on page 2: **WIDTH 75%** instead of 10%.
 - **1.3** – December 2026 – added a **transposition table** to the appendix: for each key pressed, the interval and the 13 resulting notes.
 - **1.2** – December 2026 – new fonts and text styles; greyscale figures, suitable for black-and-white printing.
 - **1.1** – December 2026 – first English edition, translated from the Italian version 1.1.
